@@ -6,7 +6,7 @@ const app = express();
 
 // 1. STANDARD CORS
 app.use(cors({
-  origin: true,
+  origin: '*',
   credentials: true
 }));
 
